@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Digital - M. Fahri Sainullah</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg, #3b0000, #8b0000, #ff4d4d);
+      min-height:100vh;
+      overflow-x:hidden;
+      color:white;
+    }
+
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .portfolio{
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(14px);
+      border:1px solid rgba(255,255,255,0.2);
+      border-radius:30px;
+      overflow:hidden;
+      box-shadow:0 15px 40px rgba(0,0,0,0.3);
+      animation:muncul 1s ease;
+    }
+
+    @keyframes muncul{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    .header{
+      background: linear-gradient(135deg, #b30000, #ff3333);
+      padding:60px 20px;
+      text-align:center;
+      position:relative;
+    }
+
+    .header::before{
+      content:'';
+      position:absolute;
+      width:320px;
+      height:320px;
+      background:rgba(255,255,255,0.15);
+      border-radius:50%;
+      top:-140px;
+      right:-120px;
+    }
+
+    .header img{
+      width:170px;
+      height:170px;
+      border-radius:50%;
+      border:5px solid white;
+      object-fit:cover;
+      margin-bottom:20px;
+      box-shadow:0 0 30px rgba(255,255,255,0.6);
+      position:relative;
+      z-index:2;
+    }
+
+    .header h1{
+      font-size:40px;
+      margin-bottom:10px;
+      letter-spacing:1px;
+      position:relative;
+      z-index:2;
+    }
+
+    .header p{
+      font-size:18px;
+      color:white;
+      position:relative;
+      z-index:2;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:13px 35px;
+      background:white;
+      color:#b30000;
+      text-decoration:none;
+      border-radius:35px;
+      font-weight:600;
+      transition:0.3s;
+      position:relative;
+      z-index:2;
+    }
+
+    .btn:hover{
+      background:#3b0000;
+      color:white;
+      transform:scale(1.05);
+    }
+
+    .content{
+      padding:45px;
+    }
+
+    .title{
+      text-align:center;
+      font-size:34px;
+      margin-bottom:35px;
+      color:#ffffff;
+    }
+
+    .bio{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:22px;
+      margin-bottom:45px;
+    }
+
+    .bio-box{
+      background: rgba(255,255,255,0.15);
+      padding:22px;
+      border-radius:20px;
+      border-left:5px solid #ff4d4d;
+      transition:0.3s;
+    }
+
+    .bio-box:hover{
+      transform:translateY(-6px);
+      background: rgba(255,255,255,0.25);
+      box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .bio-box h3{
+      margin-bottom:10px;
+      color:#ffffff;
+      font-size:20px;
+    }
+
+    .bio-box p{
+      color:#f1f5f9;
+      line-height:1.7;
+      font-size:15px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background: rgba(255,255,255,0.15);
+      border-radius:22px;
+      padding:28px;
+      transition:0.4s;
+      border:1px solid rgba(255,255,255,0.2);
+    }
+
+    .card:hover{
+      transform:translateY(-8px) scale(1.02);
+      background: rgba(255,255,255,0.25);
+      box-shadow:0 12px 25px rgba(0,0,0,0.2);
+    }
+
+    .card h2{
+      color:white;
+      margin-bottom:15px;
+      font-size:25px;
+    }
+
+    .card p{
+      line-height:1.9;
+      color:#f1f5f9;
+      font-size:15px;
+    }
+
+    .footer{
+      text-align:center;
+      padding:25px;
+      border-top:1px solid rgba(255,255,255,0.2);
+      font-size:14px;
+      color:white;
+      margin-top:35px;
+    }
+
+    @media(max-width:768px){
+
+      .header h1{
+        font-size:30px;
+      }
+
+      .title{
+        font-size:28px;
+      }
+
+      .content{
+        padding:25px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="portfolio">
+
+      <div class="header">
+
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Foto Profil">
+
+        <h1>M. FAHRI SAINULLAH</h1>
+
+        <p>X TKJ 2 • Teknik Komputer Dan Jaringan</p>
+        <p>SMKN 10 MAKASSAR</p>
+
+        <a href="#" class="btn">PORTOFOLIO DIGITAL</a>
+
+      </div>
+
+      <div class="content">
+
+        <h2 class="title">BIODATA SINGKAT</h2>
+
+        <div class="bio">
+
+          <div class="bio-box">
+            <h3>Nama</h3>
+            <p>M. Fahri Sainullah</p>
+          </div>
+
+          <div class="bio-box">
+            <h3>Kelas</h3>
+            <p>X TKJ 2</p>
+          </div>
+
+          <div class="bio-box">
+            <h3>Jurusan</h3>
+            <p>Teknik Komputer Dan Jaringan</p>
+          </div>
+
+          <div class="bio-box">
+            <h3>Asal Sekolah</h3>
+            <p>SMKN 10 MAKASSAR</p>
+          </div>
+
+          <div class="bio-box">
+            <h3>Hobby</h3>
+            <p>Sepak Bola & Badminton</p>
+          </div>
+
+        </div>
+
+        <div class="grid">
+
+          <div class="card">
+            <h2>Tentang Saya</h2>
+
+            <p>
+              Halo! Saya M. Fahri Sainullah, seorang siswa jurusan Teknik Komputer Dan Jaringan 
+              di SMKN 10 Makassar. Saya memiliki minat besar dalam dunia teknologi, komputer, 
+              dan jaringan internet. Saya juga aktif dan senang mempelajari hal-hal baru untuk 
+              meningkatkan kemampuan serta pengalaman saya.
+            </p>
+          </div>
+
+          <div class="card">
+            <h2>Prinsip Hidup</h2>
+
+            <p>
+              “Terus belajar, bekerja keras, dan jangan pernah menyerah dalam mencapai impian.”
+            </p>
+          </div>
+
+          <div class="card">
+            <h2>Motivasi</h2>
+
+            <p>
+              Saya percaya bahwa kesuksesan dapat diraih dengan usaha, doa, dan semangat 
+              pantang menyerah. Saya ingin menjadi pribadi yang sukses, membanggakan orang tua, 
+              dan berguna bagi banyak orang di masa depan.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="footer">
+        © 2026 Portofolio Digital | M. Fahri Sainullah
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
